@@ -1,4 +1,4 @@
-# WorkPacer (v1.2.0)
+# WorkPacer (v1.2.1)
 
 **WorkPacer** là ứng dụng desktop đa nền tảng (**Windows & macOS**) giúp theo dõi thông minh nhịp độ làm việc & thời gian rời máy (*idle time*), bảo vệ sức khỏe (quy tắc 20-20-20 toàn màn hình, cảnh báo ngồi lâu, Pomodoro nổi) và tự động tổng hợp **Báo cáo hằng ngày cuối ca (Daily Report)** định dạng chuẩn Tab (`\t`).
 
